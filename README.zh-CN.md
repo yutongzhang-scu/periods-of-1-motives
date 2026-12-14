@@ -4,7 +4,7 @@
 
 本项目提供主定理两个结论的**条件形式化**，公开名称为 `Periods.theorem_1_1`。证明采用曲面生成系统的路线。
 
-1. 对给定实现系统中的每个对象 $N$，证明 $\mathrm{trdeg}_{\mathbb{Q}}\,F(P_N)\geq \dim \mathrm{MT}(N)=\dim \mathrm{Gal}_{\mathrm{mot}}(N)$。超越次数包括定义域的参数。
+1. 对给定实现系统中的每个对象 $N$，证明 $`\mathrm{trdeg}_{\mathbb{Q}}\,F(P_N)\geq \dim \mathrm{MT}(N)=\dim \mathrm{Gal}_{\mathrm{mot}}(N)`$。超越次数包括定义域的参数。
 2. 当 $F$ 的超越次数有限时，对任意有限个 Deligne 1-动机的直和，证明局部标记和光滑坐标存在。在每个符合定义的局部图中，证明 $C(x)=\sigma(x)=P_M$ 和 $\mathrm{Lie}\,\mathrm{MT}(M)_{\mathbb{C}}\subseteq\mathrm{im}\,d(C^{-1}\sigma)_x$。
 
 ## 验证范围
