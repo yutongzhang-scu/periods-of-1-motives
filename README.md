@@ -18,7 +18,8 @@ For finite transcendence degree and a finite sum $M$ of Deligne 1-motives, the s
 
 $$
 C(x)=\sigma(x)=P_M,\qquad
-\operatorname{Lie}\operatorname{MT}(M)_{\mathbb C}\;\subseteq\;\operatorname{im}\,d(C^{-1}\sigma)_x.
+\mathrm{Lie}\,\mathrm{MT}(M)_{\mathbb{C}}
+\subseteq \mathrm{im}\,d(C^{-1}\sigma)_x.
 $$
 
 The statement includes existence of a local marking and of charts. The inclusion holds for every marking and chart specified by the definitions.
