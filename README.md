@@ -9,7 +9,9 @@ A conditional Lean 4 formalization of both conclusions of Theorem 1.1 in [Zhang 
 For an algebraically closed subfield $F$ of $\mathbb C$, a realization system $R$ and each object $N$ in it, the first assertion is
 
 $$
-\operatorname{trdeg}_{\mathbb Q}F(P_N)\;\geq\;\dim\operatorname{MT}(N)\;=\;\dim\operatorname{Gal}_{\mathrm{mot}}(N).
+\mathrm{trdeg}_{\mathbb{Q}}\,F(P_N)
+\geq \dim \mathrm{MT}(N)
+= \dim \mathrm{Gal}_{\mathrm{mot}}(N).
 $$
 
 For finite transcendence degree and a finite sum $M$ of Deligne 1-motives, the second assertion is
